@@ -1,0 +1,17 @@
+{
+  "name": "pro-youtube-creator-channel-system",
+  "displayName": "Repeatable YouTube Packaging, Title/Thumbnail, and Production Workflows (Quy trình sản xuất YouTube lặp lại từ đóng gói Title, Thumbnail đến kịch bản)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pro-youtube-creator-channel-system",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Repeatable YouTube Packaging, Title/Thumbnail, and Production Workflows | Quy trình sản xuất YouTube lặp lại từ đóng gói Title, Thumbnail đến kịch bản - Xây dựng hệ thống vận hành kênh",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pro-youtube-creator-channel-system (Quy trình sản xuất YouTube lặp lại từ đóng gói Title, Thumbnail đến kịch bản) to my current task",
+    "Validate inputs and checklist for pro-youtube-creator-channel-system"
+  ]
+}
